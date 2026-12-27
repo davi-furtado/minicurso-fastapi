@@ -27,7 +27,19 @@ Antes de iniciar o minicurso, é necessário ter instalado as seguintes ferramen
 
 - `fastapi[standard]`
 
-As bibliotecas podem ser instaladas utilizando:
+Crie um ambiente virtual com o `venv` e ative:
+
+```bash
+python -m venv .venv
+
+# Windows
+.venv\Scripts\activate
+
+# Linux ou macOS
+source .venv/bin/activate
+```
+
+Com o ambiente ativo, instale as bibliotecas com o `pip`:
 
 ```bash
 pip install .
@@ -474,8 +486,8 @@ minicurso-fastapi/
 ├── example.py
 ├── LICENSE
 ├── main.py
+├── pyproject.toml
 ├── README.md
-├── requirements.txt
 ├── tarefas.json
 ├── tarefas.py
 └── gabarito/
@@ -535,7 +547,7 @@ Esses assuntos ficam fora do escopo deste minicurso.
 | `tarefas.json` | Arquivo de armazenamento das tarefas |
 | `main.py` | Arquivo para iniciar o desenvolvimento da API |
 | `gabarito/main.py` | API completa desenvolvida durante o minicurso |
-| `requirements.txt` | Dependências do projeto |
+| `pyproject.toml` | Versão do Python e dependências do projeto |
 
 ---
 
