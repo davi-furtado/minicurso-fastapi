@@ -13,14 +13,14 @@ LOCAL_JSON = "../tarefas.json"
 
 def carregar_tarefas():
     try:
-        with open(LOCAL_JSON, "r", encoding="utf-8") as arquivo:
+        with open(LOCAL_JSON, "r") as arquivo:
             return load(arquivo)
     except (FileNotFoundError, JSONDecodeError):
         return []
 
 
 def salvar_tarefas(tarefas):
-    with open(LOCAL_JSON, "w", encoding="utf-8") as arquivo:
+    with open(LOCAL_JSON, "w") as arquivo:
         dump(tarefas, arquivo, indent=2, ensure_ascii=False)
 
 
