@@ -44,7 +44,7 @@ def criar_tarefa():
 
     response = httpx.post(
         f"{API_URL}/tarefas",
-        json=dados,
+        params=dados,
     )
 
     if response.status_code == 201:
@@ -88,7 +88,7 @@ def atualizar_tarefa():
 
     response = httpx.patch(
         f"{API_URL}/tarefas/{id_tarefa}",
-        json=dados,
+        params=dados,
     )
 
     if response.is_success:
