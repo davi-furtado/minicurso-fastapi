@@ -1,0 +1,121 @@
+<div align="center">
+
+# FastAPI Workshop
+
+_Building a REST API in practice._
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+[![License MIT](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
+
+🇺🇸 English | [🇧🇷 Português](README.md)
+
+</div>
+
+## About
+
+Files used in an introductory **FastAPI** workshop taught by **Davi Reis Furtado** and **Gabriel de Almeida Dias**. The goal is to introduce **REST APIs**, **HTTP**, **JSON** and **FastAPI** in a practical way, by building a task API. All the material is in Portuguese.
+
+It was taught at the 14th Mostra do Conhecimento at IFF Bom Jesus do Itabapoana, in 2026.
+
+![Automatic documentation of the task API, with the endpoints created in the workshop](docs/capa.webp)
+
+## Features
+
+- Class slides in `slides.pptx`.
+- Example of consuming a public API.
+- Task API to complete during the class, with an answer key.
+- Terminal interface to test the API.
+
+## Installation
+
+```bash
+git clone https://github.com/davi-furtado/minicurso-fastapi.git
+cd minicurso-fastapi
+```
+
+### Tools
+
+- Python 3.15 or later
+- Visual Studio Code, with the Python extension
+
+### Python libraries
+
+Create a virtual environment with `venv` and activate it:
+
+```bash
+python -m venv .venv
+
+# Windows
+.venv\Scripts\activate
+
+# Linux or macOS
+source .venv/bin/activate
+```
+
+With the environment active, install the libraries with `pip`:
+
+```bash
+pip install .
+```
+
+## Usage
+
+1. Follow the content with the slides and write your API in `main.py`.
+2. Run the API with `fastapi dev main.py` and open `http://localhost:8000/docs`.
+3. In another terminal, run `python tarefas.py` to use the API.
+4. Compare it with the finished version, in `gabarito/main.py`.
+
+## Workshop content
+
+1. What an API is: client, server, request, response and JSON
+2. Consuming an external API
+3. Getting to know FastAPI
+4. CORS and communication with the frontend
+5. Creating the first API
+6. Route parameters
+7. Task CRUD
+8. Storing the tasks in JSON
+9. HTTP status codes and error handling
+10. Automatic documentation, with Swagger UI and ReDoc
+11. Testing the API
+
+The full content, with code, is in the [Portuguese README](README.md#conteúdo-do-minicurso).
+
+## Development
+
+The code is formatted with [Ruff](https://docs.astral.sh/ruff/).
+
+### Files
+
+| File | Description |
+| --- | --- |
+| `exemplo.py` | Example of consuming an external API |
+| `tarefas.py` | Terminal interface to consume the task API |
+| `tarefas.json` | File that stores the tasks |
+| `main.py` | Starting point of the API |
+| `gabarito/main.py` | Complete API built during the workshop |
+| `pyproject.toml` | Python version and project dependencies |
+
+## Release history
+
+There are no published releases yet. Every change is in the [commit history](https://github.com/davi-furtado/minicurso-fastapi/commits/main).
+
+## Contributing
+
+Found a bug or have an idea? Open an [issue](https://github.com/davi-furtado/minicurso-fastapi/issues). To send a change:
+
+1. [Fork](https://github.com/davi-furtado/minicurso-fastapi/fork) the repository.
+2. Create a branch: `git checkout -b my-change`.
+3. Commit your change: `git commit -m "Describe the change"`.
+4. Push the branch: `git push origin my-change`.
+5. Open a pull request.
+
+## Authors
+
+- [Davi Reis Furtado](https://github.com/davi-furtado)
+- Gabriel de Almeida Dias
+
+## License
+
+Distributed under the MIT license. See the [LICENSE](LICENSE) file.
