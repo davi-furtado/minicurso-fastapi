@@ -562,36 +562,30 @@ Esses assuntos ficam fora do escopo deste minicurso.
 
 O código é formatado com o [Ruff](https://docs.astral.sh/ruff/).
 
-### Arquivos
-
-| Arquivo | Descrição |
-| ------------------ | ---------------------------------------------------- |
-| `exemplo.py` | Exemplo de consumo de uma API externa |
-| `tarefas.py` | Interface de terminal para consumir a API de tarefas |
-| `tarefas.json` | Arquivo de armazenamento das tarefas |
-| `main.py` | Arquivo para iniciar o desenvolvimento da API |
-| `gabarito/main.py` | API completa desenvolvida durante o minicurso |
-| `pyproject.toml` | Versão do Python e dependências do projeto |
-
 ### Estrutura
+
+Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); os comentários foram acrescentados à mão:
 
 ```text
 minicurso-fastapi/
-├── .gitignore
-├── exemplo.py
-├── LICENSE
 ├── docs/
 │   └── capa.webp
-├── main.py
-├── Dockerfile
-├── pyproject.toml
-├── slides.pptx
+├── gabarito/
+│   ├── __init__.py
+│   └── main.py     # API completa desenvolvida durante o minicurso
+├── .dockerignore
+├── .editorconfig
+├── .gitignore
+├── Dockerfile      # imagem Docker
+├── en.md           # este README em inglês
+├── exemplo.py      # exemplo de consumo de uma API externa
+├── LICENSE
+├── main.py         # arquivo para iniciar o desenvolvimento da API
+├── pyproject.toml  # versão do Python e dependências do projeto
 ├── README.md
-├── en.md
-├── tarefas.json
-├── tarefas.py
-└── gabarito/
-    └── main.py
+├── slides.pptx     # slides da aula
+├── tarefas.json    # arquivo de armazenamento das tarefas
+└── tarefas.py      # interface de terminal para consumir a API de tarefas
 ```
 
 ## Histórico de versões
