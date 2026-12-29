@@ -101,16 +101,31 @@ The full content, with code, is in the [Portuguese README](README.md#conteúdo-d
 
 The code is formatted with [Ruff](https://docs.astral.sh/ruff/).
 
-### Files
+### Structure
 
-| File | Description |
-| --- | --- |
-| `exemplo.py` | Example of consuming an external API |
-| `tarefas.py` | Terminal interface to consume the task API |
-| `tarefas.json` | File that stores the tasks |
-| `main.py` | Starting point of the API |
-| `gabarito/main.py` | Complete API built during the workshop |
-| `pyproject.toml` | Python version and project dependencies |
+Generated with [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); the comments were added by hand:
+
+```text
+minicurso-fastapi/
+├── docs/
+│   └── capa.webp
+├── gabarito/
+│   ├── __init__.py
+│   └── main.py     # complete API built during the workshop
+├── .dockerignore
+├── .editorconfig
+├── .gitignore
+├── Dockerfile      # Docker image
+├── en.md
+├── exemplo.py      # example of consuming an external API
+├── LICENSE
+├── main.py         # starting point of the API
+├── pyproject.toml  # Python version and project dependencies
+├── README.md       # this README in Portuguese
+├── slides.pptx     # class slides
+├── tarefas.json    # file that stores the tasks
+└── tarefas.py      # terminal interface to consume the task API
+```
 
 ## Release history
 
