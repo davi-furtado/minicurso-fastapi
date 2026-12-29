@@ -1,29 +1,49 @@
 <div align="center">
 
-# FastAPI
+# Minicurso de FastAPI
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
+_Construindo uma API REST na prática._
 
-_Construindo uma API REST na prática_
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=for-the-badge)](LICENSE)
+
+🇧🇷 Português | [🇺🇸 English](en.md)
 
 </div>
 
+## Sobre
+
 Este repositório contém os arquivos utilizados no minicurso de introdução ao **FastAPI**, ministrado por **Davi Reis Furtado** e **Gabriel de Almeida Dias**. O objetivo é introduzir os conceitos de **API REST**, **HTTP**, **JSON** e **FastAPI** de forma prática, construindo uma API de tarefas.
 
-## 👨🏽‍💻 Pré-requisitos
+Foi dado na XIV Mostra do Conhecimento do IFF Bom Jesus do Itabapoana, em 2026.
 
-Antes de iniciar o minicurso, é necessário ter instalado as seguintes ferramentas.
+![Documentação automática da API de tarefas, com os endpoints criados no minicurso](docs/capa.webp)
 
-### 🧰 Ferramentas
+## Funcionalidades
+
+- Slides da aula em `slides.pptx`.
+- Exemplo de consumo de uma API pública.
+- API de tarefas para completar durante a aula, com gabarito.
+- Interface de terminal para testar a API.
+
+## Instalação
+
+```bash
+git clone https://github.com/davi-furtado/minicurso-fastapi.git
+cd minicurso-fastapi
+```
+
+### Ferramentas
 
 - Python 3.15 ou superior
 - Visual Studio Code
 
-### 🧩 Extensões para VS Code
+### Extensões para VS Code
 
 - Python
 
-### 📦 Bibliotecas Python
+### Bibliotecas Python
 
 - `fastapi[standard]`
 
@@ -45,9 +65,14 @@ Com o ambiente ativo, instale as bibliotecas com o `pip`:
 pip install .
 ```
 
----
+## Como usar
 
-## 📚 Conteúdo do Minicurso
+1. Acompanhe o conteúdo abaixo com os slides e escreva sua API em `main.py`.
+2. Execute a API com `fastapi dev main.py` e abra `http://localhost:8000/docs`.
+3. Em outro terminal, rode `python tarefas.py` para usar a API.
+4. Compare com a versão pronta, em `gabarito/main.py`.
+
+## Conteúdo do minicurso
 
 ### 1. O que é uma API
 
@@ -90,7 +115,7 @@ Neste exemplo será utilizada a **BrasilAPI**, consultando informações da tabe
 Arquivo:
 
 ```text
-example.py
+exemplo.py
 ```
 
 Com esse exemplo podemos observar conceitos importantes:
@@ -478,23 +503,7 @@ python tarefas.py
 
 A API precisa estar executando em outro terminal.
 
-### 12. Estrutura do projeto
-
-```text
-minicurso-fastapi/
-├── .gitignore
-├── example.py
-├── LICENSE
-├── main.py
-├── pyproject.toml
-├── README.md
-├── tarefas.json
-├── tarefas.py
-└── gabarito/
-    └── main.py
-```
-
-### 13. O que aprendemos
+### 12. O que aprendemos
 
 Ao final do minicurso, teremos visto:
 
@@ -520,9 +529,7 @@ Ao final do minicurso, teremos visto:
 - ReDoc
 - Armazenamento em JSON
 
----
-
-## 🔜 Próximos passos
+## Próximos passos
 
 Depois de aprender os fundamentos, uma API pode evoluir para projetos maiores utilizando recursos como:
 
@@ -536,21 +543,60 @@ Depois de aprender os fundamentos, uma API pode evoluir para projetos maiores ut
 
 Esses assuntos ficam fora do escopo deste minicurso.
 
----
+## Desenvolvimento
 
-## 📄 Arquivos
+O código é formatado com o [Ruff](https://docs.astral.sh/ruff/).
+
+### Arquivos
 
 | Arquivo | Descrição |
 | ------------------ | ---------------------------------------------------- |
-| `example.py` | Exemplo de consumo de uma API externa |
+| `exemplo.py` | Exemplo de consumo de uma API externa |
 | `tarefas.py` | Interface de terminal para consumir a API de tarefas |
 | `tarefas.json` | Arquivo de armazenamento das tarefas |
 | `main.py` | Arquivo para iniciar o desenvolvimento da API |
 | `gabarito/main.py` | API completa desenvolvida durante o minicurso |
 | `pyproject.toml` | Versão do Python e dependências do projeto |
 
----
+### Estrutura
 
-## 📜 Licença
+```text
+minicurso-fastapi/
+├── .gitignore
+├── exemplo.py
+├── LICENSE
+├── docs/
+│   └── capa.webp
+├── main.py
+├── pyproject.toml
+├── slides.pptx
+├── README.md
+├── en.md
+├── tarefas.json
+├── tarefas.py
+└── gabarito/
+    └── main.py
+```
 
-Este projeto está sob a licença _MIT_. Para mais detalhes, consulte o arquivo [LICENSE](LICENSE).
+## Histórico de versões
+
+Ainda não há versões publicadas. Todas as mudanças estão no [histórico de commits](https://github.com/davi-furtado/minicurso-fastapi/commits/main).
+
+## Como contribuir
+
+Encontrou um erro ou tem uma ideia? Abra uma [issue](https://github.com/davi-furtado/minicurso-fastapi/issues). Para enviar uma mudança:
+
+1. Faça um [fork](https://github.com/davi-furtado/minicurso-fastapi/fork) do repositório.
+2. Crie um branch: `git checkout -b minha-mudanca`.
+3. Faça o commit: `git commit -m "Descreva a mudança"`.
+4. Envie o branch: `git push origin minha-mudanca`.
+5. Abra um pull request.
+
+## Autores
+
+- [Davi Reis Furtado](https://github.com/davi-furtado)
+- Gabriel de Almeida Dias
+
+## Licença
+
+Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
