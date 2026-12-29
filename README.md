@@ -575,6 +575,7 @@ minicurso-fastapi/
 │   └── main.py     # API completa desenvolvida durante o minicurso
 ├── .dockerignore
 ├── .editorconfig
+├── .gitattributes
 ├── .gitignore
 ├── Dockerfile      # imagem Docker
 ├── en.md           # este README em inglês

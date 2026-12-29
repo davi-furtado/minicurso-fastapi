@@ -114,6 +114,7 @@ minicurso-fastapi/
 │   └── main.py     # complete API built during the workshop
 ├── .dockerignore
 ├── .editorconfig
+├── .gitattributes
 ├── .gitignore
 ├── Dockerfile      # Docker image
 ├── en.md
