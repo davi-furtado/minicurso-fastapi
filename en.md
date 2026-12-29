@@ -59,6 +59,21 @@ With the environment active, install the libraries with `pip`:
 pip install .
 ```
 
+### With Docker
+
+Instead of the steps above, with [Docker](https://docs.docker.com/get-started/get-docker/) installed, run this in the project folder:
+
+```bash
+docker build -t minicurso-fastapi .
+docker run --rm -p 8000:8000 minicurso-fastapi
+```
+
+This starts the finished version (`gabarito/main.py`) at `http://localhost:8000/docs`. To run yours, in `main.py`:
+
+```bash
+docker run --rm -p 8000:8000 -v "${PWD}:/app" -w /app minicurso-fastapi fastapi dev main.py --host 0.0.0.0
+```
+
 ## Usage
 
 1. Follow the content with the slides and write your API in `main.py`.

@@ -65,6 +65,21 @@ Com o ambiente ativo, instale as bibliotecas com o `pip`:
 pip install .
 ```
 
+### Com Docker
+
+Em vez dos passos acima, com o [Docker](https://docs.docker.com/get-started/get-docker/) instalado, rode na pasta do projeto:
+
+```bash
+docker build -t minicurso-fastapi .
+docker run --rm -p 8000:8000 minicurso-fastapi
+```
+
+Sobe a versão pronta (`gabarito/main.py`) em `http://localhost:8000/docs`. Para rodar a sua, em `main.py`:
+
+```bash
+docker run --rm -p 8000:8000 -v "${PWD}:/app" -w /app minicurso-fastapi fastapi dev main.py --host 0.0.0.0
+```
+
 ## Como usar
 
 1. Acompanhe o conteúdo abaixo com os slides e escreva sua API em `main.py`.
@@ -568,6 +583,7 @@ minicurso-fastapi/
 ├── docs/
 │   └── capa.webp
 ├── main.py
+├── Dockerfile
 ├── pyproject.toml
 ├── slides.pptx
 ├── README.md
