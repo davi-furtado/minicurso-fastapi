@@ -1,0 +1,15 @@
+.git
+.github
+.gitignore
+.dockerignore
+Dockerfile
+en.md
+docs
+.venv
+__pycache__
+*.pyc
+build
+dist
+*.spec
+slides.pptx
+.ruff_cache
