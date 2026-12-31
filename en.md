@@ -1,8 +1,8 @@
 <div align="center">
 
-# FastAPI Workshop
+# FastAPI: building REST APIs with Python
 
-_Building a REST API in practice._
+_A hands-on workshop where we build a task API._
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
