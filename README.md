@@ -1,8 +1,8 @@
 <div align="center">
 
-# Minicurso de FastAPI
+# FastAPI: construindo APIs REST com Python
 
-_Construindo uma API REST na prática._
+_Minicurso prático, com a construção de uma API de tarefas._
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)

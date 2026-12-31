@@ -1,7 +1,7 @@
 [project]
 name = "minicurso-fastapi"
 version = "1.0.0"
-description = "Curso de FastAPI básico"
+description = "FastAPI: construindo APIs REST com Python"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.15"
