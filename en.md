@@ -4,9 +4,10 @@
 
 _A hands-on workshop where we build a task API._
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-[![License MIT](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
+<img src="docs/icons/python.svg" width="48" height="48" alt="Python" title="Python" />
+<img src="docs/icons/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI" />
+
+[![License MIT](docs/icons/license-mit.svg)](LICENSE)
 
 [🇧🇷 Português](README.md) | 🇺🇸 English
 
@@ -103,11 +104,12 @@ The code is formatted with [Ruff](https://docs.astral.sh/ruff/).
 
 ### Structure
 
-Generated with [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); the comments were added by hand:
+Generated with [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n -i "docs/icons/*"`); the comments were added by hand:
 
 ```text
 minicurso-fastapi/
 ├── docs/
+│   ├── icons/      # images of this README and their links
 │   └── capa.webp
 ├── gabarito/
 │   ├── __init__.py
