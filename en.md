@@ -4,9 +4,8 @@
 
 _A hands-on workshop where we build a task API._
 
-<img src="docs/icons/python.svg" width="48" height="48" alt="Python" title="Python" />
-<img src="docs/icons/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI" />
-
+![Python](docs/icons/python.svg)
+![FastAPI](docs/icons/fastapi.svg)
 [![License MIT](docs/icons/license-mit.svg)](LICENSE)
 
 [🇧🇷 Português](README.md) | 🇺🇸 English

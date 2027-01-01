@@ -4,9 +4,8 @@
 
 _Minicurso prático, com a construção de uma API de tarefas._
 
-<img src="docs/icons/python.svg" width="48" height="48" alt="Python" title="Python" />
-<img src="docs/icons/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI" />
-
+![Python](docs/icons/python.svg)
+![FastAPI](docs/icons/fastapi.svg)
 [![Licença MIT](docs/icons/licenca-mit.svg)](LICENSE)
 
 🇧🇷 Português | [🇺🇸 English](en.md)
